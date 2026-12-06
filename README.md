@@ -24,11 +24,11 @@
 
 Sou **desenvolvedor FullStack, Mobile e DBA**, com quase 5 anos de experiência no desenvolvimento e na evolução de sistemas corporativos. Meu foco é o **back-end em .NET/C#** (APIs REST, microsserviços e integrações), com **front-end em Angular**.
 
-Atuo no **setor financeiro**: hoje sou IT Analyst na Santander Investimentos e já trabalhei em integrações de Open Finance com Itaú e Caixa e em projetos com o Banco do Brasil.
+Atuo no **setor financeiro**: hoje sou IT Analyst na Santander Investimentos e já passei pelo Banco PAN (pela A5 Solutions), por integrações de Open Finance com Itaú e Caixa e por projetos com o Banco do Brasil.
 
 Gosto de pegar sistemas legados e deixá-los rápidos, seguros e escaláveis, com SOLID, Clean Architecture e DDD.
 
-- 🔭 **Agora:** IT Analyst na Santander Investimentos, com C# e Angular
+- 🔭 **Agora:** IT Analyst na Santander Investimentos, com C#, .NET, Angular, AWS, Azure e mensageria
 - ⚡ **Especialidades:** performance, mensageria com RabbitMQ e integrações críticas
 - 🗄️ **Dados:** SQL Server, Oracle (PL/SQL), MySQL, PostgreSQL, MongoDB e Redis
 - ☁️ **Nuvem:** AWS, Azure e Oracle Cloud, com a certificação OCI Foundations Associate
@@ -38,12 +38,12 @@ Gosto de pegar sistemas legados e deixá-los rápidos, seguros e escaláveis, co
 ## Destaques
 
 <p align="center">
-  <img src="assets/hl-1.svg" width="262" alt="5 dias para 20 minutos: novo motor de agendamento com menos de 100 MB de RAM e CPU abaixo de 5% (Trisul)">
-  <img src="assets/hl-2.svg" width="262" alt="4 dias para 10 minutos: rotinas de processamento otimizadas em integrações escaláveis (TOTVS IP)">
-  <img src="assets/hl-3.svg" width="262" alt="Zero downtime: mais de 1.000 resgates e 1.500 compras no e-commerce com o Banco do Brasil (Grupo Emarangon)">
-  <img src="assets/hl-4.svg" width="262" alt="Economia na casa dos milhões ao consolidar ambientes com Cloud e Docker (TOTVS IP)">
-  <img src="assets/hl-5.svg" width="262" alt="Open Finance: integrações de alta complexidade com Itaú e Caixa, na AWS (Trisul)">
-  <img src="assets/hl-6.svg" width="262" alt="Mais de 2.000 atendimentos técnicos de alta complexidade (TOTVS IP)">
+  <img src="assets/hl-1.svg" width="262" alt="5 dias para 20 minutos: criei um novo motor de agendamento de tarefas para rodar as rotinas automáticas da empresa em minutos, com menos de 100 MB de RAM e CPU abaixo de 5% (Trisul)">
+  <img src="assets/hl-2.svg" width="262" alt="4 dias para 10 minutos: otimizei integrações para ligar as plataformas dos clientes a sistemas de terceiros com rotinas que rodam em minutos (TOTVS IP)">
+  <img src="assets/hl-3.svg" width="262" alt="Zero downtime: refatorei o e-commerce e a integração com o ERP para sustentar o resgate de brindes com o Banco do Brasil, com mais de 1.000 resgates e 1.500 compras sem queda (Grupo Emarangon)">
+  <img src="assets/hl-4.svg" width="262" alt="Milhões: consolidei os ambientes com Cloud e Docker para cortar o custo de infraestrutura dos projetos (TOTVS IP)">
+  <img src="assets/hl-5.svg" width="262" alt="Open Finance: estruturei o ambiente na AWS para viabilizar as integrações com Itaú e Caixa e automatizar rotinas como as réguas de cobrança (Trisul)">
+  <img src="assets/hl-6.svg" width="262" alt="Mais de 2.000 atendimentos técnicos de alta complexidade para manter funcionando os sistemas Protheus de clientes de grande porte (TOTVS IP)">
 </p>
 
 ## Stack e habilidades
@@ -60,7 +60,7 @@ Gosto de pegar sistemas legados e deixá-los rápidos, seguros e escaláveis, co
 
 <p align="center">
   <img src="assets/stack-arquitetura.svg" width="396" alt="Mensageria e arquitetura: RabbitMQ, arquitetura orientada a eventos, SOLID, Clean Architecture, DDD e MVC">
-  <img src="assets/stack-plataformas.svg" width="396" alt="Plataformas e integrações: NICE CXone, MS Dynamics, Mega ERP, Protheus, Fluig e SkyOne">
+  <img src="assets/stack-plataformas.svg" width="396" alt="Plataformas e integrações: MS Dynamics, Mega ERP, Protheus, Fluig e SkyOne">
 </p>
 
 <details>
@@ -68,14 +68,14 @@ Gosto de pegar sistemas legados e deixá-los rápidos, seguros e escaláveis, co
 <br>
 <p align="center">
   <img src="assets/stack-web.svg" width="396" alt="Web e linguagens: HTML5, CSS3, Sass, jQuery, Three.js, Bun, CakePHP, SQLite, ADVPL e VBScript">
-  <img src="assets/stack-infra.svg" width="396" alt="Infraestrutura e CMS: Linux, Windows Server, Apache, cPanel, CyberPanel, WordPress e Local WP">
+  <img src="assets/stack-infra.svg" width="396" alt="Infraestrutura e plataformas: NICE CXone, Linux, Windows Server, Apache, cPanel, CyberPanel, WordPress e Local WP">
 </p>
 </details>
 
 ## Experiência
 
 <p align="center">
-  <img src="assets/timeline.svg" width="100%" alt="Linha do tempo: TOTVS IP (2022–2023), Miró Soluções (2024), Grupo Emarangon (2024–2025), Trisul SA (2025–2026) e Santander Investimentos (desde dez/2026)">
+  <img src="assets/timeline.svg" width="100%" alt="Linha do tempo: TOTVS IP (2022–2023), Miró Soluções (2024), Grupo Emarangon (2024–2025), Trisul SA (2025–2026), A5 Solutions (set–dez/2026) e Santander Investimentos (desde dez/2026)">
 </p>
 
 <details open>
@@ -84,7 +84,19 @@ Gosto de pegar sistemas legados e deixá-los rápidos, seguros e escaláveis, co
 
 São Paulo/SP (híbrido)
 
-- Desenvolvimento de aplicações com C# (.NET) e Angular na Santander Investimentos, a antiga Toro Investimentos.
+- Desenvolvimento FullStack com C# e .NET no back-end e Angular no front-end, na antiga Toro Investimentos.
+- Nuvem com AWS e Azure e comunicação entre serviços com mensageria.
+
+</details>
+
+<details>
+<summary><b>A5 Solutions</b> · FullStack Developer · <i>set/2026 – dez/2026</i></summary>
+<br>
+
+São Paulo/SP (híbrido)
+
+- Desenvolvedor FullStack alocado no Banco PAN (grupo BTG Pactual).
+- Desenvolvimento em .NET/C# da integração de URA com a plataforma NICE CXone.
 
 </details>
 
