@@ -1,112 +1,172 @@
-<div align="center">
-  <img src="astronauta.gif" width="250" alt="Astronauta explorando o espaço">
+<a name="topo"></a>
 
-  <h1>Olá, eu sou o Ighor Drummond! 👋</h1>
-  
-  <strong>Desenvolvedor Front-end & Fullstack</strong>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Ighor Drummond — Desenvolvedor FullStack .NET (C#), Angular e Node.js">
+</p>
 
-  <p>
-    Com habilidades robustas em diversas tecnologias, estou comprometido em criar experiências de usuário intuitivas e desenvolver sistemas completos e inovadores.
-  </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ighordrummond/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
+  <a href="https://port-folio-drummond.vercel.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfólio"></a>
+  <a href="mailto:ighordrummond2001@gmail.com"><img src="assets/btn-email.svg" height="46" alt="E-mail"></a>
+  <a href="https://www.instagram.com/ighordrummond/"><img src="assets/btn-instagram.svg" height="46" alt="Instagram"></a>
+</p>
 
-  <a href="https://www.linkedin.com/in/ighordrummond/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://port-folio-drummond.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio">
-  </a>
-  <a href="https://www.instagram.com/ighordrummond/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-</div>
+<p align="center">
+  <a href="#sobre-mim"><b>Sobre mim</b></a> &nbsp;•&nbsp;
+  <a href="#destaques"><b>Destaques</b></a> &nbsp;•&nbsp;
+  <a href="#stack-e-habilidades"><b>Stack</b></a> &nbsp;•&nbsp;
+  <a href="#experiência"><b>Experiência</b></a> &nbsp;•&nbsp;
+  <a href="#formação-e-cursos"><b>Formação</b></a> &nbsp;•&nbsp;
+  <a href="#no-github"><b>GitHub</b></a>
+</p>
 
+## Sobre mim
+
+Sou **desenvolvedor FullStack, Mobile e DBA**, com quase 5 anos de experiência no desenvolvimento e na evolução de sistemas corporativos. Meu foco é o **back-end em .NET/C#** (APIs REST, microsserviços e integrações), com **front-end em Angular**.
+
+Atuo no **setor financeiro**: hoje sou IT Analyst na Santander Investimentos e já trabalhei em integrações de Open Finance com Itaú e Caixa e em projetos com o Banco do Brasil.
+
+Gosto de pegar sistemas legados e deixá-los rápidos, seguros e escaláveis, com SOLID, Clean Architecture e DDD.
+
+- 🔭 **Agora:** IT Analyst na Santander Investimentos, com C# e Angular
+- ⚡ **Especialidades:** performance, mensageria com RabbitMQ e integrações críticas
+- 🗄️ **Dados:** SQL Server, Oracle (PL/SQL), MySQL, PostgreSQL, MongoDB e Redis
+- ☁️ **Nuvem:** AWS, Azure e Oracle Cloud, com a certificação OCI Foundations Associate
+- 🔄 **Métodos:** Scrum e Kanban, com Jira, Wrike e Planner
+- 📍 **Base:** São Paulo/SP
+
+## Destaques
+
+<p align="center">
+  <img src="assets/hl-1.svg" width="262" alt="5 dias para 20 minutos: novo motor de agendamento com menos de 100 MB de RAM e CPU abaixo de 5% (Trisul)">
+  <img src="assets/hl-2.svg" width="262" alt="4 dias para 10 minutos: rotinas de processamento otimizadas em integrações escaláveis (TOTVS IP)">
+  <img src="assets/hl-3.svg" width="262" alt="Zero downtime: mais de 1.000 resgates e 1.500 compras no e-commerce com o Banco do Brasil (Grupo Emarangon)">
+  <img src="assets/hl-4.svg" width="262" alt="Economia na casa dos milhões ao consolidar ambientes com Cloud e Docker (TOTVS IP)">
+  <img src="assets/hl-5.svg" width="262" alt="Open Finance: integrações de alta complexidade com Itaú e Caixa, na AWS (Trisul)">
+  <img src="assets/hl-6.svg" width="262" alt="Mais de 2.000 atendimentos técnicos de alta complexidade (TOTVS IP)">
+</p>
+
+## Stack e habilidades
+
+<p align="center">
+  <img src="assets/stack-backend.svg" width="396" alt="Back-end: C#, .NET Core, .NET Framework, ASP.NET, APIs REST, microsserviços, Node.js, PHP e Laravel">
+  <img src="assets/stack-frontend.svg" width="396" alt="Front-end e mobile: Angular, React, TypeScript, JavaScript, Bootstrap, React Native, Ionic e NativePHP">
+</p>
+
+<p align="center">
+  <img src="assets/stack-dados.svg" width="396" alt="Bancos de dados: SQL Server, Oracle, PL/SQL, MySQL, PostgreSQL, MongoDB e Redis">
+  <img src="assets/stack-cloud.svg" width="396" alt="Cloud e DevOps: AWS (EC2, ECS, S3, Lambda, RDS, SES, API Gateway e VPC), Azure, Oracle Cloud, Docker, GitHub Actions, GitLab, Git Flow e SVN">
+</p>
+
+<p align="center">
+  <img src="assets/stack-arquitetura.svg" width="396" alt="Mensageria e arquitetura: RabbitMQ, arquitetura orientada a eventos, SOLID, Clean Architecture, DDD e MVC">
+  <img src="assets/stack-plataformas.svg" width="396" alt="Plataformas e integrações: NICE CXone, MS Dynamics, Mega ERP, Protheus, Fluig e SkyOne">
+</p>
+
+<details>
+<summary><b>Ver outras tecnologias que já usei</b></summary>
+<br>
+<p align="center">
+  <img src="assets/stack-web.svg" width="396" alt="Web e linguagens: HTML5, CSS3, Sass, jQuery, Three.js, Bun, CakePHP, SQLite, ADVPL e VBScript">
+  <img src="assets/stack-infra.svg" width="396" alt="Infraestrutura e CMS: Linux, Windows Server, Apache, cPanel, CyberPanel, WordPress e Local WP">
+</p>
+</details>
+
+## Experiência
+
+<p align="center">
+  <img src="assets/timeline.svg" width="100%" alt="Linha do tempo: TOTVS IP (2022–2023), Miró Soluções (2024), Grupo Emarangon (2024–2025), Trisul SA (2025–2026) e Santander Investimentos (desde dez/2026)">
+</p>
+
+<details open>
+<summary><b>Santander Investimentos</b> · IT Analyst II · <i>dez/2026 – atual</i></summary>
 <br>
 
----
+São Paulo/SP (híbrido)
 
-### 🚀 Minhas Estatísticas
+- Desenvolvimento de aplicações com C# (.NET) e Angular na Santander Investimentos, a antiga Toro Investimentos.
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=IghorDrummond&show_icons=true&theme=merko&hide_border=true" alt="Estatísticas do GitHub do Ighor" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IghorDrummond&theme=blue-green&layout=compact&hide_border=true" alt="Linguagens mais utilizadas" />
-</div>
+</details>
 
+<details>
+<summary><b>Trisul SA</b> · FullStack Developer Pleno · <i>mar/2025 – set/2026</i></summary>
 <br>
 
----
+São Paulo/SP (híbrido)
 
-### 👨‍💻 Tecnologias e Ferramentas
+- **Arquitetura FullStack e mensageria:** desenvolvi portais e aplicações internas de ponta a ponta, com Angular no front-end e APIs/microsserviços em .NET C# no back-end. Implementei arquitetura orientada a eventos com RabbitMQ para orquestrar processos financeiros críticos (pagamentos e remessas) e integrar todo o ciclo de vida: prospects, propostas, contratos e clientes.
+- **Integração de sistemas core:** refatorei completamente a integração entre o Mega ERP e o MS Dynamics e criei uma interface de monitoramento que identifica falhas na fila e direciona ações corretivas automaticamente, reduzindo drasticamente o tempo de análise.
+- **Performance:** arquitetei um novo motor de agendamento de tarefas que reduziu processamentos de 5 dias para 20 minutos, com consumo mínimo de infraestrutura (menos de 100 MB de RAM e CPU abaixo de 5%).
+- **Cloud e Open Finance:** estruturei o ambiente na AWS, com EC2 para hospedagem e automação de rotinas (como réguas de cobrança) e S3 para armazenamento escalável, viabilizando integrações de alta complexidade em Open Finance com Itaú e Caixa.
+- **Dados e BI:** fiz engenharia reversa no motor do Crystal Reports (SAP), estruturando uma base escalável para relatórios estratégicos dinâmicos e preparando o motor legado de 32 bits para arquiteturas de 64 bits.
 
-**🎨 Front-end & UI/UX**
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TS">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
-  <img src="https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white" alt="Threejs">
-  <img src="https://img.shields.io/badge/Bootstrap_5-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass">
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery">
+</details>
+
+<details>
+<summary><b>Grupo Emarangon</b> · FullStack Developer · <i>set/2024 – fev/2025</i></summary>
+<br>
+
+Barueri/SP
+
+- Sustentação e arquitetura de sistemas de alta transacionalidade, com destaque para e-commerce e resgate de brindes em parceria direta com o Banco do Brasil.
+- Refatoração completa da plataforma web e otimização de integrações complexas com o ERP principal: um sistema escalável que processou mais de 1.000 resgates e 1.500 compras iniciais com zero downtime.
+- **AppSec:** identifiquei e neutralizei uma ameaça avançada (rootkit), implementei blindagens no nível da aplicação e reforcei a arquitetura, garantindo a integridade dos dados bancários sob picos de tráfego.
+
+</details>
+
+<details>
+<summary><b>Miró Soluções</b> · Analista de Suporte DBA (Mega ERP) · <i>fev/2024 – set/2024</i></summary>
+<br>
+
+Sorocaba/SP
+
+- Suporte em nível DBA ao Mega ERP, com melhorias, customizações e aprimoramento de funções nativas em PL/SQL e Oracle, reduzindo tempo e custos nos processos das empresas clientes.
+
+</details>
+
+<details>
+<summary><b>TOTVS IP</b> · Software Developer · <i>fev/2022 – set/2023</i></summary>
+<br>
+
+Sorocaba/SP (remoto)
+
+- **Integrações e front-end:** desenvolvi soluções de integração entre plataformas corporativas e sistemas de terceiros dos clientes com C# e .NET, e usei Angular na construção e modernização de interfaces, com foco na ferramenta Fluig.
+- Customizações complexas e integrações no ecossistema Protheus para clientes de grande porte, como DHL e RodoNaves.
+- **Cloud/FinOps:** liderei a consolidação de ambientes com Cloud e Docker, gerando economia na casa dos milhões; implementei armazenamento com AWS S3 para artefatos (relatórios e boletos) e um fluxo assíncrono de disparo de e-mails com AWS SES e RabbitMQ.
+- **Eficiência:** otimizações em integrações escaláveis reduziram rotinas de processamento de 4 dias para 10 minutos; mais de 2.000 atendimentos técnicos de alta complexidade.
+
+</details>
+
+## Formação e cursos
+
+<p align="center">
+  <img src="assets/edu-formacao.svg" width="396" alt="Formação: Tecnólogo em Análise e Desenvolvimento de Sistemas (UniBF, 2024–2026), Profissional de design, infraestrutura, jogos e desenvolvimento web (Cedaspy, 2018–2020) e certificação Oracle Cloud Infrastructure Foundations Associate (set/2026)">
+  <img src="assets/edu-cursos.svg" width="396" alt="Cursos: NodeJS, React, React Native e TypeScript; Oracle PL/SQL; gerenciamento ágil de projetos; modelagem de dados, algoritmos e estrutura de dados">
 </p>
 
-**📱 Mobile Development**
-<p align="left">
-  <img src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white" alt="Ionic">
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+## No GitHub
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IghorDrummond/IghorDrummond/output/stats.svg" height="165" alt="Estatísticas do GitHub do Ighor">
+  <img src="https://raw.githubusercontent.com/IghorDrummond/IghorDrummond/output/top-langs.svg" height="165" alt="Linguagens mais usadas">
 </p>
 
-**⚙️ Back-end & Frameworks**
-<p align="left">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/.NET_8/9-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt="NET">
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node">
-  <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white" alt="Bun">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
-  <img src="https://img.shields.io/badge/CakePHP-D33C43?style=for-the-badge&logo=cakephp&logoColor=white" alt="CakePHP">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IghorDrummond/IghorDrummond/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IghorDrummond/IghorDrummond/output/snake.svg">
+  <img alt="Cobrinha percorrendo o gráfico de contribuições do Ighor" src="https://raw.githubusercontent.com/IghorDrummond/IghorDrummond/output/snake.svg" width="100%">
+</picture>
+
+<br><br>
+
+<p align="center">
+  <img src="astronauta.gif" width="170" alt="Astronauta flutuando no espaço">
 </p>
 
-**🗄️ DBA & Data Management**
-<p align="left">
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle">
-  <img src="https://img.shields.io/badge/PL/SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="PL/SQL">
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Obrigado pela visita! Vamos conversar? Me chame no LinkedIn ou por e-mail.">
 </p>
 
-**☁️ Infraestrutura, CI/CD & DevOps**
-<p align="left">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows-server&logoColor=white" alt="Windows Server">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache">
-  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel">
-  <img src="https://img.shields.io/badge/CyberPanel-000000?style=for-the-badge&logo=cyberpanel&logoColor=white" alt="CyberPanel">
-  <img src="https://img.shields.io/badge/Local_WP-51E0ED?style=for-the-badge&logo=local&logoColor=white" alt="Local WP">
+<p align="center">
+  <a href="#topo">Voltar ao topo ↑</a>
 </p>
-
-**🧩 Low-Code / No-Code**
-<p align="left">
-  <img src="https://img.shields.io/badge/Skyone-003366?style=for-the-badge&logo=skyone&logoColor=white" alt="Skyone">
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress">
-</p>
-
-**💾 Outras Linguagens & Legado**
-<p align="left">
-  <img src="https://img.shields.io/badge/ADVPL-00519E?style=for-the-badge&logo=totvs&logoColor=white" alt="ADVPL">
-  <img src="https://img.shields.io/badge/VBScript-005A9E?style=for-the-badge&logo=microsoft&logoColor=white" alt="VBScript">
-</p>
-
-**🔄 Metodologias Ágeis**
-<p align="left">
-  <img src="https://img.shields.io/badge/Scrum-0091D5?style=for-the-badge&logo=scrum&logoColor=white" alt="Scrum">
-  <img src="https://img.shields.io/badge/Kanban-FFD700?style=for-the-badge&logo=kanban&logoColor=black" alt="Kanban">
-</p>
-

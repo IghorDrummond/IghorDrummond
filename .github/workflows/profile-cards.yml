@@ -1,0 +1,59 @@
+# Gera os cards de estatísticas e a animação da cobrinha do README
+# e publica tudo na branch "output", sem poluir o histórico da main.
+name: Cards do perfil
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # todo dia, por volta das 6h no horário de Brasília
+  workflow_dispatch: # permite rodar manualmente pela aba Actions
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-cards.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Preparar pasta de saída
+        run: mkdir -p dist
+
+      - name: Card de estatísticas
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&locale=pt-br&rank_icon=github&bg_color=0f1729&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9&ring_color=7c5cff
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Card de linguagens
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&locale=pt-br&bg_color=0f1729&title_color=a78bfa&text_color=c9d1d9
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Cobrinha das contribuições
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark&color_snake=#a78bfa
+
+      - name: Publicar na branch output
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -q
+          git checkout -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Atualiza cards do perfil"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" output
